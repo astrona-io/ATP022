@@ -13,7 +13,7 @@ metadata:
     computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -52,7 +52,7 @@ spec:
       title: "Fundamentals, Architecture & CLI Operations"
       description: "What OpenBao is and its security model, the server configuration file and storage, and initializing, unsealing and sealing with the bao CLI."
       weight: 10
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS112
           repository: "https://github.com/astrona-io/ATS112"
@@ -63,7 +63,7 @@ spec:
       title: "Authentication Methods & Identity Management"
       description: "AppRole, Kubernetes, OIDC, TLS certificate and userpass authentication, identity entities, groups and aliases, and token types, TTLs and renewal."
       weight: 20
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS113
           repository: "https://github.com/astrona-io/ATS113"
@@ -74,7 +74,7 @@ spec:
       title: "Secrets Engines & Dynamic Credential Lifecycle"
       description: "KV version 2, a PKI hierarchy with root and intermediate CAs, dynamic PostgreSQL credentials, the Transit engine, and lease renewal and revocation."
       weight: 25
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS114
           repository: "https://github.com/astrona-io/ATS114"
@@ -85,7 +85,7 @@ spec:
       title: "Access Control Policies, Leases & Audit Devices"
       description: "Path-based policies with templates, capabilities, control groups, response wrapping, lease revocation trees, and file and syslog audit devices."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS115
           repository: "https://github.com/astrona-io/ATS115"
@@ -96,7 +96,7 @@ spec:
       title: "OpenBao Agent, Proxy & Application Integration"
       description: "OpenBao Agent auto-auth, caching and templates, OpenBao Proxy, the Kubernetes agent injector, and the HTTP API."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS116
           repository: "https://github.com/astrona-io/ATS116"
@@ -107,7 +107,7 @@ spec:
       title: "Enterprise Operations, Auto-Unseal & HA Clusters"
       description: "High availability with Integrated Storage (Raft), Transit and KMS auto-unseal, telemetry, snapshots, backup and upgrades."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS117
           repository: "https://github.com/astrona-io/ATS117"
